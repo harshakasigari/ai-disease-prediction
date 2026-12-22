@@ -1,0 +1,8 @@
+venv/
+node_modules/
+__pycache__/
+.env
+ml/data/raw/
+ml/saved_models/
+*.h5
+*.keras
