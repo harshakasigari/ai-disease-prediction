@@ -1,3 +1,5 @@
+import shutil
+from pathlib import Path
 from fastapi import APIRouter, Depends, HTTPException
 from fastapi.security import OAuth2PasswordRequestForm
 from sqlalchemy.orm import Session
@@ -70,6 +72,7 @@ def save_profile(data: ProfileIn, user: User = Depends(get_current_user),
 
 @router.delete("/me")
 def delete_account(user: User = Depends(get_current_user), db: Session = Depends(get_db)):
+    shutil.rmtree(Path("uploads") / str(user.id), ignore_errors=True)
     db.query(AuditLog).filter_by(user_id=user.id).update({"user_id": None})
     db.delete(user)
     db.add(AuditLog(user_id=None, action="account deleted"))
