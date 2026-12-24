@@ -6,3 +6,5 @@ ml/data/raw/
 ml/saved_models/
 *.h5
 *.keras
+app.db
+uploads/
