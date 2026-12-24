@@ -1,0 +1,189 @@
+{
+  "disclaimer": "This tool gives a screening estimate for education and awareness. It is not a diagnosis and does not replace a doctor. Please confirm any result with a qualified doctor.",
+  "emergency_note": "If you have any danger sign listed below, do not wait. Call your local emergency number (112 in India) or go to the nearest hospital now.",
+  "doctor_levels": {
+    "low": {
+      "title": "No urgent visit needed",
+      "message": "Follow the measures below and repeat a check if your symptoms change. A routine health check-up once a year is still a good idea."
+    },
+    "moderate": {
+      "title": "Consider seeing a doctor",
+      "message": "See a doctor in the next few weeks, or sooner if symptoms continue or get worse."
+    },
+    "high": {
+      "title": "See a doctor soon",
+      "message": "Please book a doctor visit within the next few days and take this report with you."
+    },
+    "emergency": {
+      "title": "Get medical help now",
+      "message": "Go to the nearest hospital or call emergency services immediately."
+    }
+  },
+  "conditions": {
+    "diabetes": {
+      "display_name": "Diabetes",
+      "kind": "risk",
+      "summary": "Diabetes means the body cannot keep blood sugar at a healthy level. Raised blood sugar over a long time can harm the eyes, kidneys, nerves and heart.",
+      "specialist": "General physician or endocrinologist (diabetes specialist)",
+      "preliminary_measures": [
+        "Get a blood test to confirm: a fasting blood glucose and an HbA1c test.",
+        "Cut down on sugary drinks, sweets and refined foods such as white bread and polished rice.",
+        "Eat more vegetables, pulses, whole grains and fibre, in regular meals.",
+        "Aim for about 30 minutes of brisk walking on most days of the week.",
+        "If you are overweight, even a small weight loss helps.",
+        "Do not smoke and limit alcohol."
+      ],
+      "lifestyle": [
+        "Keep a regular sleep routine of 7 to 8 hours.",
+        "Check your blood pressure and cholesterol at least once a year.",
+        "Look at your feet each day for cuts or sores that do not heal."
+      ],
+      "danger_signs": [
+        "Very strong thirst with vomiting or stomach pain",
+        "Fruity-smelling breath or fast, deep breathing",
+        "Confusion, extreme drowsiness or fainting"
+      ]
+    },
+    "heart_disease": {
+      "display_name": "Heart disease",
+      "kind": "risk",
+      "summary": "Heart disease means the heart or its blood vessels are not working as they should, often because of narrowed arteries. It can lead to chest pain or a heart attack.",
+      "specialist": "Cardiologist (heart specialist)",
+      "preliminary_measures": [
+        "Get your blood pressure, cholesterol and blood sugar checked, and an ECG if your doctor advises it.",
+        "Cut down on salt, fried food, processed meat and sweets. Eat more fruit, vegetables and whole grains.",
+        "Aim for about 30 minutes of moderate activity on most days. Start slowly if you are not active now.",
+        "Stop smoking and avoid tobacco in any form. Limit alcohol.",
+        "Manage stress and keep a regular sleep routine.",
+        "Do not start hard exercise suddenly if you have chest discomfort."
+      ],
+      "lifestyle": [
+        "Keep your weight in a healthy range.",
+        "Write down when chest discomfort happens and what you were doing, and show it to your doctor."
+      ],
+      "danger_signs": [
+        "Chest pain, pressure or tightness lasting more than a few minutes",
+        "Pain spreading to the arm, shoulder, neck or jaw",
+        "Shortness of breath, cold sweat, nausea or fainting"
+      ]
+    },
+    "pneumonia": {
+      "display_name": "Signs of pneumonia on the chest X-ray",
+      "kind": "scan",
+      "summary": "Pneumonia is an infection of the lungs. The scan shows patterns that can be seen in pneumonia. Only a doctor can confirm it.",
+      "specialist": "General physician or pulmonologist (lung specialist)",
+      "preliminary_measures": [
+        "Rest and drink plenty of fluids.",
+        "Do not take antibiotics or other prescription medicines on your own. The doctor needs to decide what is right.",
+        "Stay away from smoke, dust and anyone who is sick.",
+        "Take your temperature and write down how your breathing and cough change.",
+        "Take your X-ray to a doctor for a proper examination, ideally within a day or two."
+      ],
+      "lifestyle": [
+        "Cover your cough and wash your hands often.",
+        "Ask your doctor about vaccines that protect against chest infections, especially if you are over 60 or have a long-term illness."
+      ],
+      "danger_signs": [
+        "Difficulty breathing or breathing very fast",
+        "Blue or grey lips or fingertips",
+        "Confusion or extreme drowsiness",
+        "Chest pain that gets worse, or a high fever that does not come down"
+      ],
+      "extra_note": "Babies, older adults and people with long-term illness should see a doctor on the same day."
+    },
+    "pneumonia_clear": {
+      "display_name": "No pneumonia signs on the chest X-ray",
+      "kind": "scan_clear",
+      "summary": "The scan did not show the patterns the model looks for. This does not rule out pneumonia or other lung problems.",
+      "specialist": "General physician",
+      "preliminary_measures": [
+        "If you still have a cough, fever or breathing trouble, see a doctor anyway.",
+        "Rest, drink fluids and avoid smoke and dust."
+      ],
+      "lifestyle": [],
+      "danger_signs": [
+        "Difficulty breathing",
+        "Blue or grey lips",
+        "Chest pain or confusion"
+      ]
+    },
+    "glioma": {
+      "display_name": "Possible glioma on the brain MRI",
+      "kind": "scan",
+      "summary": "A glioma is a type of brain tumor. The scan shows a pattern the model links to this type. This is only a screening result and needs expert review.",
+      "specialist": "Neurologist or neurosurgeon",
+      "preliminary_measures": [
+        "Please stay calm. This is not a diagnosis, and the model can be wrong.",
+        "Book an appointment with a neurologist or neurosurgeon soon and take the original MRI images and report with you.",
+        "Write down your symptoms, when they started and how often they happen.",
+        "Avoid driving or working at heights if you have dizziness, blackouts or fits until a doctor has seen you."
+      ],
+      "lifestyle": [
+        "Keep a regular sleep routine and avoid alcohol until you have been seen."
+      ],
+      "danger_signs": [
+        "A fit (seizure) or loss of consciousness",
+        "Sudden severe headache or repeated vomiting with headache",
+        "Weakness or numbness on one side, or trouble speaking or seeing",
+        "Sudden confusion"
+      ]
+    },
+    "meningioma": {
+      "display_name": "Possible meningioma on the brain MRI",
+      "kind": "scan",
+      "summary": "A meningioma is a growth that starts in the thin layers around the brain. Many grow slowly. The scan shows a pattern the model links to this type. This is only a screening result and needs expert review.",
+      "specialist": "Neurologist or neurosurgeon",
+      "preliminary_measures": [
+        "Please stay calm. This is not a diagnosis, and the model can be wrong.",
+        "Book an appointment with a neurologist or neurosurgeon soon and take the original MRI images and report with you.",
+        "Write down any headaches, vision changes, weakness or memory problems and when they happen.",
+        "Avoid driving if you have dizziness, blackouts or fits until a doctor has seen you."
+      ],
+      "lifestyle": [
+        "Keep a regular sleep routine and avoid alcohol until you have been seen."
+      ],
+      "danger_signs": [
+        "A fit (seizure) or loss of consciousness",
+        "Sudden severe headache or repeated vomiting",
+        "Weakness or numbness on one side, or trouble speaking or seeing",
+        "Sudden confusion"
+      ]
+    },
+    "pituitary": {
+      "display_name": "Possible pituitary tumor on the brain MRI",
+      "kind": "scan",
+      "summary": "The pituitary is a small gland at the base of the brain that controls many hormones. Most pituitary tumors are not cancer. The scan shows a pattern the model links to this type. This is only a screening result and needs expert review.",
+      "specialist": "Endocrinologist, neurosurgeon or neurologist",
+      "preliminary_measures": [
+        "Please stay calm. This is not a diagnosis, and the model can be wrong.",
+        "Book an appointment with an endocrinologist or neurosurgeon soon and take the original MRI images and report with you.",
+        "Note any changes in vision, headaches, tiredness, weight, periods or other hormone-related changes.",
+        "Ask the doctor about blood tests for hormone levels."
+      ],
+      "lifestyle": [
+        "Keep a regular sleep routine and eat balanced meals."
+      ],
+      "danger_signs": [
+        "Sudden severe headache",
+        "Sudden loss of vision or double vision",
+        "Fainting, confusion or repeated vomiting"
+      ]
+    },
+    "brain_clear": {
+      "display_name": "No tumor signs detected on the brain MRI",
+      "kind": "scan_clear",
+      "summary": "The scan did not show the patterns the model looks for. This does not rule out a tumor or other brain problem, because the model can miss them.",
+      "specialist": "Neurologist",
+      "preliminary_measures": [
+        "If you have ongoing headaches, fits, vision changes, weakness or memory problems, see a doctor even though this result is clear.",
+        "Take the original MRI report to your doctor."
+      ],
+      "lifestyle": [],
+      "danger_signs": [
+        "A fit (seizure) or loss of consciousness",
+        "Sudden severe headache",
+        "Weakness on one side or trouble speaking"
+      ]
+    }
+  }
+}
